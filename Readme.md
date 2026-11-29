@@ -3,6 +3,7 @@
 </div>
 
 <div align="center">
+  <a href="assets/pfp.png"><img src="assets/pfp-circle.png" width="112" alt="Legendscene avatar" /></a>
   <p><strong>Software Developer · Automation · Application Security</strong></p>
   <p>Building practical software, developer tools, and useful products.</p>
   <p>
