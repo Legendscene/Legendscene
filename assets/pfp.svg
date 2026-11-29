@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Legendscene avatar">
+  <title>Legendscene — Kitsune Protocol</title>
+  <defs>
+    <radialGradient id="bgCyan" cx="26%" cy="16%" r="72%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="46%" stop-color="#0EA5E9" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgViolet" cx="78%" cy="86%" r="72%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="56%">
+      <stop offset="55%" stop-color="#05080F" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#05080F" stop-opacity="0.88"/>
+    </radialGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="48%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="neonSoft" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="52%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="headFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2A46"/>
+      <stop offset="52%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="earFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#111A2E" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="eyeFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="35%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55"/>
+      <circle cx="0" cy="0" r="1.5" fill="#38BDF8" fill-opacity="0.5"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="circleClip">
+      <circle cx="512" cy="512" r="512"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#070B14"/>
+
+  <g clip-path="url(#circleClip)">
+    <rect width="1024" height="1024" fill="url(#bgCyan)"/>
+    <rect width="1024" height="1024" fill="url(#bgViolet)"/>
+    <rect width="1024" height="1024" fill="url(#grid)" opacity="0.42"/>
+    <circle cx="512" cy="512" r="390" fill="url(#coreGlow)"/>
+
+    <polygon points="512,150 826,331 826,693 512,874 198,693 198,331" fill="none" stroke="#334155" stroke-width="1.5" stroke-opacity="0.35"/>
+
+    <g stroke="#475569" stroke-width="2" stroke-linecap="round" opacity="0.7">
+      <line x1="512" y1="36" x2="512" y2="54"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(30 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(60 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(90 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(120 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(150 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(180 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(210 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(240 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(270 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(300 512 512)"/>
+      <line x1="512" y1="36" x2="512" y2="54" transform="rotate(330 512 512)"/>
+    </g>
+
+    <circle cx="512" cy="512" r="444" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="2 12" opacity="0.85"/>
+    <circle cx="512" cy="512" r="458" fill="none" stroke="url(#neon)" stroke-width="4" stroke-linecap="round" stroke-dasharray="90 2790" transform="rotate(-90 512 512)" opacity="0.9"/>
+    <circle cx="512" cy="512" r="458" fill="none" stroke="url(#neonSoft)" stroke-width="4" stroke-linecap="round" stroke-dasharray="56 2824" transform="rotate(84 512 512)" opacity="0.65"/>
+    <circle cx="512" cy="512" r="472" fill="none" stroke="url(#neon)" stroke-width="2" opacity="0.45"/>
+
+    <rect width="1024" height="1024" fill="url(#vignette)"/>
+
+    <g fill="none" stroke-linecap="round">
+      <path d="M286 236 L226 188 L178 188" stroke="#38BDF8" stroke-width="3" stroke-opacity="0.5"/>
+      <circle cx="178" cy="188" r="5" fill="#38BDF8" stroke="none"/>
+      <circle cx="226" cy="188" r="3" fill="#070B14" stroke="#38BDF8" stroke-width="2"/>
+
+      <path d="M738 236 L798 188 L846 188" stroke="#A78BFA" stroke-width="3" stroke-opacity="0.5"/>
+      <circle cx="846" cy="188" r="5" fill="#A78BFA" stroke="none"/>
+      <circle cx="798" cy="188" r="3" fill="#070B14" stroke="#A78BFA" stroke-width="2"/>
+
+      <path d="M306 548 L242 590 L208 646" stroke="#A78BFA" stroke-width="3" stroke-opacity="0.45"/>
+      <circle cx="208" cy="646" r="5" fill="#A78BFA" stroke="none"/>
+      <circle cx="242" cy="590" r="3" fill="#070B14" stroke="#A78BFA" stroke-width="2"/>
+
+      <path d="M718 548 L782 590 L816 646" stroke="#38BDF8" stroke-width="3" stroke-opacity="0.45"/>
+      <circle cx="816" cy="646" r="5" fill="#38BDF8" stroke="none"/>
+      <circle cx="782" cy="590" r="3" fill="#070B14" stroke="#38BDF8" stroke-width="2"/>
+    </g>
+
+    <path d="M512 704 C420 690 342 630 306 548 L262 430 L286 236 L392 374 L512 408 L632 374 L738 236 L762 430 L718 548 C682 630 604 690 512 704 Z"
+          fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="26" filter="url(#glow)"/>
+    <path d="M512 704 C420 690 342 630 306 548 L262 430 L286 236 L392 374 L512 408 L632 374 L738 236 L762 430 L718 548 C682 630 604 690 512 704 Z"
+          fill="url(#headFill)" stroke="url(#neon)" stroke-width="13" stroke-linejoin="round"/>
+
+    <path d="M286 236 L330 394 L392 374 Z" fill="url(#earFill)" stroke="url(#neon)" stroke-width="5" stroke-linejoin="round" opacity="0.95"/>
+    <path d="M738 236 L694 394 L632 374 Z" fill="url(#earFill)" stroke="url(#neonSoft)" stroke-width="5" stroke-linejoin="round" opacity="0.95"/>
+
+    <path d="M512 408 L512 468" stroke="#334155" stroke-width="2" stroke-dasharray="3 7" opacity="0.8"/>
+
+    <g filter="url(#softGlow)">
+      <path d="M354 508 L438 486 L424 540 L362 546 Z" fill="url(#eyeFill)"/>
+      <path d="M670 508 L586 486 L600 540 L662 546 Z" fill="url(#eyeFill)"/>
+    </g>
+    <path d="M354 508 L438 486 L424 540 L362 546 Z" fill="url(#eyeFill)"/>
+    <path d="M670 508 L586 486 L600 540 L662 546 Z" fill="url(#eyeFill)"/>
+
+    <path d="M352 462 L442 440" stroke="url(#neon)" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+    <path d="M672 462 L582 440" stroke="url(#neonSoft)" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+
+    <path d="M512 556 L534 574 L512 596 L490 574 Z" fill="url(#neon)" filter="url(#softGlow)"/>
+    <path d="M512 596 L512 628" stroke="url(#neon)" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+    <path d="M512 628 C496 644 482 650 464 650" stroke="#64748B" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M512 628 C528 644 542 650 560 650" stroke="#64748B" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+    <path d="M384 598 L444 576" stroke="#64748B" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+    <path d="M640 598 L580 576" stroke="#64748B" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+
+    <path d="M512 344 L521 363 L540 372 L521 381 L512 400 L503 381 L484 372 L503 363 Z" fill="url(#neon)" filter="url(#softGlow)"/>
+    <circle cx="512" cy="372" r="3.5" fill="#F0F9FF"/>
+
+    <circle cx="512" cy="512" r="508" fill="none" stroke="#0EA5E9" stroke-width="1.5" stroke-opacity="0.18"/>
+  </g>
+</svg>
