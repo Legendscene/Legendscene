@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://pranayprajapati.qzz.io">
-    <img src="assets/profile-banner.svg" alt="Pranay Prajapati — Software Developer, Automation &amp; Application Security" width="100%" />
+    <img src="assets/profile-banner.svg?v=2" alt="Pranay Prajapati — Software Developer, Automation &amp; Application Security" width="100%" />
   </a>
 </div>
 
