@@ -1,11 +1,12 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Pranay Prajapati — Software Developer" width="100%" />
+  <a href="https://pranayprajapati.qzz.io">
+    <img src="assets/profile-banner.svg" alt="Pranay Prajapati — Software Developer, Automation &amp; Application Security" width="100%" />
+  </a>
 </div>
 
 <div align="center">
-  <a href="assets/pfp.png"><img src="assets/pfp-circle.png" width="112" alt="Legendscene avatar" /></a>
-  <p><strong>Software Developer · Automation · Application Security</strong></p>
-  <p>Building practical software, developer tools, and useful products.</p>
+  <a href="assets/pfp.png"><img src="assets/pfp-circle.png" width="84" alt="Legendscene avatar" /></a>
+  <p><em>I build software that works quietly — APIs, apps, bots, and the tools in between.</em></p>
   <p>
     <a href="https://pranayprajapati.qzz.io">Portfolio</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/pranay-prajapati-0a26b8402">LinkedIn</a> &nbsp;·&nbsp;
@@ -15,48 +16,53 @@
 
 ## About
 
-I build applications and developer tools across desktop, web, and mobile. My interests include software architecture, automation, API design, and application security.
+I build applications and developer tools across desktop, web, and mobile. My work sits at the intersection of product engineering, automation, and application security — from high-throughput APIs and rate-limiting systems to Discord bots and cross-platform apps.
 
-My primary languages are **TypeScript, JavaScript, and Python**, with additional experience building in Kotlin.
+I care about software that is fast, dependable, and quiet: the kind you stop noticing because it simply works.
 
-## Selected projects
+| Build | Automate | Secure |
+| :--- | :--- | :--- |
+| Desktop, web, and mobile applications | Bots, scripts, and internal tooling | API hardening, rate limiting, and defensive design |
 
-| Project | Description |
-| --- | --- |
-| [Optinix](https://github.com/Legendscene/optinix) | A Windows performance and system utility suite. |
-| [Surge](https://github.com/Legendscene/Surge-Smart-API-Rate-Limiting-and-Monitoring) | API rate limiting and monitoring tools. |
-| [My-Presence](https://github.com/Legendscene/My-Presence) | An Android app that connects device activity with Discord Rich Presence. |
-| [My-Presence Desktop](https://github.com/Legendscene/My-Presence-Desktop) | Desktop companion for the My-Presence project. |
+## Selected work
 
-## Technologies
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**Optinix**](https://github.com/Legendscene/optinix-releases) | Performance and system utility suite for Windows and Android. | `Windows` `Android` |
+| [**Zen Launcher**](https://github.com/Legendscene/Zenlauncher-releases) | Official builds and release notes for Zen Launcher on Android and desktop. | `Android` `Desktop` |
+| [**Surge**](https://github.com/Legendscene/Surge-Smart-API-Rate-Limiting-and-Monitoring) | Smart API rate limiting, live monitoring, and DDoS protection. | `TypeScript` `Redis` `Node.js` |
+| [**My-Presence**](https://github.com/Legendscene/My-Presence-Android) | Turns Android device activity into a sleek Discord Rich Presence. | `Kotlin` `Android` |
+| [**My-Presence Desktop**](https://github.com/Legendscene/My-Presence-Desktop) | Windows app for building and previewing custom Discord Rich Presence profiles. | `TypeScript` `Electron` |
+| [**darkcaptcha**](https://github.com/Legendscene/darkcaptcha) | Captcha-solving and automation toolkit for Node.js. | `JavaScript` `Node.js` |
 
-<div align="center">
+Also building [Discord Server Cloner](https://github.com/Legendscene/Discord-server-cloner-pc), [Discord Bulk Emoji Downloader](https://github.com/Legendscene/Discord-Bulk-Emoji-Downloader), and open-source [GitHub profile templates](https://github.com/Legendscene/github-profiles-template). More on [GitHub](https://github.com/Legendscene?tab=repositories).
 
-**Languages**
+## Toolkit
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,kotlin&theme=light" alt="TypeScript, JavaScript, Python, Kotlin" />
-
-**Frameworks & platforms**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,electron,discord&theme=light" alt="React, Node.js, Electron, Discord" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,githubactions,linux,vscode&theme=light" alt="Git, GitHub Actions, Linux, Visual Studio Code" />
-
-</div>
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | TypeScript · JavaScript · Python · Kotlin |
+| **Frameworks & runtimes** | React · Next.js · Node.js · Electron · Tailwind CSS · Express |
+| **Data & cloud** | PostgreSQL · MongoDB · Redis · Supabase · Firebase · Cloudflare · Vercel |
+| **Tooling & security** | Docker · GitHub Actions · Linux · Git · Postman · API hardening |
 
 ## Connect
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-3F5E54?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pranayprajapati.qzz.io)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-46534D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranayprajapati444@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-526B61?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranay-prajapati-0a26b8402)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pranayprajapati.qzz.io-1E293B?style=flat-square&labelColor=0B1220&logo=vercel&logoColor=38BDF8)](https://pranayprajapati.qzz.io)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pranay%20Prajapati-1E293B?style=flat-square&labelColor=0B1220&logo=linkedin&logoColor=38BDF8)](https://linkedin.com/in/pranay-prajapati-0a26b8402)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-pranayprajapati444@gmail.com-1E293B?style=flat-square&labelColor=0B1220&logo=gmail&logoColor=38BDF8)](mailto:pranayprajapati444@gmail.com)
 
-[![Instagram](https://img.shields.io/badge/Instagram-whois__pranay-66766D?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/whois_pranay)
-[![X](https://img.shields.io/badge/X-legendscen-66766D?style=flat&logo=x&logoColor=white)](https://twitter.com/legendscen)
-[![Discord](https://img.shields.io/badge/Discord-legendscene-66766D?style=flat&logo=discord&logoColor=white)](https://discord.com/users/1189590421307924562)
+<br />
+
+[![Discord](https://img.shields.io/badge/Discord-legendscene-1E293B?style=flat-square&labelColor=0B1220&logo=discord&logoColor=38BDF8)](https://discord.com/users/1189590421307924562)
+&nbsp;
+[![Instagram](https://img.shields.io/badge/Instagram-whois__pranay-1E293B?style=flat-square&labelColor=0B1220&logo=instagram&logoColor=38BDF8)](https://www.instagram.com/whois_pranay)
+&nbsp;
+[![X](https://img.shields.io/badge/X-legendscen-1E293B?style=flat-square&labelColor=0B1220&logo=x&logoColor=38BDF8)](https://twitter.com/legendscen)
 
 </div>
 
